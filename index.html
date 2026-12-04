@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ra1nveil_911 · Portfolio</title>
+  <meta name="description" content="喜欢 vibecoding 做创意项目。Visual FX, visual servoing, interactive typography and 3D scenes." />
+  <style>
+    :root {
+      --bg: #f6f8f8;
+      --paper: #ffffff;
+      --ink: #16211f;
+      --muted: #5d6b68;
+      --line: #dde7e5;
+      --teal: #0f9d8f;
+      --cyan: #38bdb0;
+      --soft: #e7f3f1;
+      --shadow: 0 10px 30px rgba(22, 33, 31, 0.08);
+      --radius: 18px;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+        "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 56px 24px 72px; }
+    header { margin-bottom: 40px; }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 8px;
+      color: var(--teal); font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+    .eyebrow::before { content: ""; width: 22px; height: 2px; background: var(--teal); border-radius: 2px; }
+    h1 { font-size: clamp(34px, 6vw, 52px); line-height: 1.1; margin: 0 0 14px; letter-spacing: -0.02em; }
+    .intro { max-width: 620px; color: var(--muted); font-size: 17px; margin: 0; }
+    .meta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
+    .pill {
+      background: var(--paper); border: 1px solid var(--line); border-radius: 999px;
+      padding: 8px 14px; font-size: 14px; color: var(--muted);
+    }
+    .section-title { display: flex; align-items: baseline; justify-content: space-between; margin: 36px 0 18px; }
+    .section-title h2 { font-size: 20px; margin: 0; letter-spacing: -0.01em; }
+    .section-title span { color: var(--muted); font-size: 13px; }
+    .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    @media (max-width: 860px) { .grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 560px) { .grid { grid-template-columns: 1fr; } }
+    .card {
+      background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius);
+      padding: 22px; text-decoration: none; color: inherit; display: flex; flex-direction: column; gap: 12px;
+      transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+    }
+    .card:hover { transform: translateY(-4px); box-shadow: var(--shadow); border-color: var(--cyan); }
+    .card .tag { font-size: 12px; color: var(--teal); letter-spacing: 0.06em; text-transform: uppercase; }
+    .card h3 { margin: 0; font-size: 18px; line-height: 1.35; }
+    .card p { margin: 0; color: var(--muted); font-size: 14px; }
+    .card .foot { margin-top: auto; display: flex; justify-content: space-between; align-items: center; }
+    .card .repo { font-size: 13px; color: var(--muted); }
+    .card .open { font-size: 13px; color: var(--teal); font-weight: 600; }
+    .card.wip { background: #fbfcfc; }
+    .card.wip:hover { transform: none; box-shadow: none; }
+    .badge { font-size: 12px; color: var(--muted); background: var(--soft); border-radius: 999px; padding: 4px 10px; }
+    footer { margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; color: var(--muted); font-size: 14px; }
+    footer a { color: var(--teal); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <div class="eyebrow">Portfolio · Portal</div>
+      <h1>Ra1nveil_911</h1>
+      <p class="intro">喜欢 vibecoding 做创意项目。这里汇集互动视觉、视觉伺服仿真、字体实验与 3D 场景作品。</p>
+      <div class="meta">
+        <span class="pill">Static HTML · GitHub Pages</span>
+        <span class="pill">TypeScript / JavaScript / HTML</span>
+        <span class="pill">Three.js · Canvas · Vite</span>
+      </div>
+    </header>
+
+    <section>
+      <div class="section-title">
+        <h2>Live Projects</h2>
+        <span>Published demos</span>
+      </div>
+      <div class="grid">
+        <a class="card" href="https://pengrunyi.github.io/visual-fx/" target="_blank" rel="noopener">
+          <span class="tag">Visual FX</span>
+          <h3>Visual FX 视觉特效合集</h3>
+          <p>12 个互动视觉场景，Canvas 动效与随机化实验集合。</p>
+          <div class="foot">
+            <span class="repo">Pengrunyi/visual-fx</span>
+            <span class="open">Open →</span>
+          </div>
+        </a>
+        <a class="card" href="https://pengrunyi.github.io/visual-servo-lab/" target="_blank" rel="noopener">
+          <span class="tag">Robotics · Simulation</span>
+          <h3>Visual Servo Lab 视觉伺服实验台</h3>
+          <p>IBVS / PBVS 对照仿真，观察视觉伺服控制在图像空间与位置空间的表现。</p>
+          <div class="foot">
+            <span class="repo">Pengrunyi/visual-servo-lab</span>
+            <span class="open">Open →</span>
+          </div>
+        </a>
+        <a class="card" href="https://pengrunyi.github.io/playboi-carti-/" target="_blank" rel="noopener">
+          <span class="tag">Interactive Typography</span>
+          <h3>WLR 八指视觉实验</h3>
+          <p>专辑封面互动装置，模拟 TouchDesigner 式视觉编辑体验。</p>
+          <div class="foot">
+            <span class="repo">Pengrunyi/playboi-carti-</span>
+            <span class="open">Open →</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-title">
+        <h2>Work in Progress</h2>
+        <span>Other repositories</span>
+      </div>
+      <div class="grid">
+        <div class="card wip">
+          <span class="tag">Typography Lab</span>
+          <h3>Glitch Type Lab</h3>
+          <p>GLITCH TYPE 创意字体工作站，Canvas 特效、种子随机化与图片/视频导出。</p>
+          <div class="foot"><span class="repo">Pengrunyi/glitch-type-lab</span><span class="badge">WIP</span></div>
+        </div>
+        <div class="card wip">
+          <span class="tag">Collage Editor</span>
+          <h3>Paperplay</h3>
+          <p>本地拼贴海报编辑器，可编辑图层、构图变体与 PNG/JPG 导出。</p>
+          <div class="foot"><span class="repo">Pengrunyi/paperplay</span><span class="badge">WIP</span></div>
+        </div>
+        <div class="card wip">
+          <span class="tag">Three.js Scene</span>
+          <h3>CyberLab</h3>
+          <p>赛博朋克实验室与雨夜巨型城市，基于 Three.js、TypeScript 与 Vite。</p>
+          <div class="foot"><span class="repo">Pengrunyi/cyberlab</span><span class="badge">WIP</span></div>
+        </div>
+        <div class="card wip">
+          <span class="tag">Interactive Guide</span>
+          <h3>Cocktail Guide</h3>
+          <p>20 款经典鸡尾酒互动指南：配方、教程与调制动画。</p>
+          <div class="foot"><span class="repo">Pengrunyi/cocktail-guide</span><span class="badge">WIP</span></div>
+        </div>
+        <div class="card wip">
+          <span class="tag">Miniature 3D</span>
+          <h3>Rainy Corner</h3>
+          <p>Three.js 搭建的互动微型 3D 便利店雨夜场景。</p>
+          <div class="foot"><span class="repo">Pengrunyi/rainy-corner</span><span class="badge">WIP</span></div>
+        </div>
+        <div class="card wip">
+          <span class="tag">Cyber Visual</span>
+          <h3>Cyber Visual Sketch</h3>
+          <p>Codex 生成的赛博视觉实验项目。</p>
+          <div class="foot"><span class="repo">Pengrunyi/-</span><span class="badge">WIP</span></div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <span>© 2026 Ra1nveil_911 · Built with static HTML/CSS, no build step.</span>
+      <a href="https://github.com/Pengrunyi" target="_blank" rel="noopener">GitHub →</a>
+    </footer>
+  </main>
+</body>
+</html>
